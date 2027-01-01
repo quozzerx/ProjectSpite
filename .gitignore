@@ -1,0 +1,45 @@
+# Game files and personal builds
+*.apk
+*.aab
+*.xci
+*.nsp
+*.nsz
+*.nca
+*.nup
+*.cpk
+*.spv
+*.bin
+*.so
+
+# Private keys and credentials
+*.keys
+*.key
+*.pem
+*.jks
+*.keystore
+.env
+.env.*
+local.properties
+
+# Build directories and private data
+build/
+output/
+input/
+assets/
+game/
+romfs/
+exefs/
+shaders/
+saves/
+backups/
+private/
+generated/
+
+# Temporary files
+*.log
+*.tmp
+*.zip
+*.7z
+*.tar.gz
+__pycache__/
+.gradle/
