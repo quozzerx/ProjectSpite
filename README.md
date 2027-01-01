@@ -10,7 +10,9 @@ Install Project Spite on an Android device, provide your own legally obtained ga
 
 ## Current status — January 1, 2027
 
-**Development alpha (v0.19-alpha manager). Not yet a public, end-to-end installer.**
+**Development paused. Historical developer archive (v0.19-alpha era), not a public, end-to-end installer.**
+
+The original Project Spite source is now available under GPL-3.0-only as a sanitized development archive. This is a source handoff, not a working release APK or a reproducible clean-device build.
 
 The project has successfully built and run NSD3Recomp on a Samsung Galaxy S24 Ultra, including rebuilding from upstream changes. The latest breakthrough is fresh shader preparation entirely on the phone.
 
@@ -43,6 +45,15 @@ Translated shaders: 1315 / 1315
 
 The output count and non-empty shader files passed verification. Runtime testing with this newly generated cache specifically remains outstanding.
 
+## Developer source archive
+
+- [Download the reviewed developer source archive](ProjectSpite-v0.19-alpha-DeveloperArchive.zip) (49 files, including source, historical patch, handoff notes and license)
+- [GPL v3 license](LICENSE)
+
+After extracting the ZIP, read `archive/README.md` for the limitations and handoff notes. The snapshot is in `archive/v0.18-snapshot/` and the integration patch is `archive/ProjectSpite-v0.19-manager-build.sh`.
+
+The snapshot predates v0.19. The final integration is preserved separately as a historical patch; redacted lines, private signing material and missing first-run preparation remain unresolved. It has not been rebuilt from these published files. Do not run the archival scripts on a device with data you wish to retain.
+
 ## Follow development
 
 - [Roadmap](ROADMAP.md)
@@ -53,7 +64,7 @@ The output count and non-empty shader files passed verification. Runtime testing
 
 ## Downloads and contributions
 
-This repository is initially a public development journal, not a downloadable game or finished installer. No game files, personal game-derived APKs, keys, generated game code, or prepared game assets are included. Please do not attach such material to issues.
+This repository is a public development journal and source archive, not a downloadable game or finished installer. Active development is paused; contributors may study the archive, propose changes, and continue the independent manager under its license. No game files, personal game-derived APKs, keys, generated game code, or prepared game assets are included. Please do not attach such material to issues.
 
 If you report a test result, include your device, Android version, the build revision, and a sanitized log. Never share personal keys, signing credentials, or copyrighted game data.
 

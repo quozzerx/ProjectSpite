@@ -2,6 +2,12 @@
 
 These entries summarize verified development milestones. Versions are internal experimental manager/build revisions, not public software releases.
 
+## 2027-01-01 — Public developer source archive
+
+- Published the sanitized pre-v0.19 source snapshot and the separate v0.19 manager integration patch under GPL-3.0-only.
+- Removed personal build fingerprints, excluded private signing material, active candidate state, and game-derived outputs.
+- Development paused; the public archive is a reference handoff, not a clean-build release or a playable game.
+
 ## 2027-01-01 — Fresh shader preparation
 
 - Generated a new shader cache entirely on the Samsung Galaxy S24 Ultra using Termux and upstream tools.
